@@ -1,0 +1,13 @@
+numpy
+torch
+torchvision
+transformers
+datasets
+evaluate
+accelerate
+scikit-learn
+matplotlib
+kagglehub
+Pillow
+ipywidgets
+jupyter

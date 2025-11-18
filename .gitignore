@@ -1,0 +1,19 @@
+# Entorno virtual de Python
+/rayos_x_venv/
+/data/
+/.cache/
+
+# Archivos de Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de VS Code
+.vscode/
+
+# Directorios de salida del modelo (Checkpoints)
+/vit-chest-xray-results/
+/vit-chest-xray-results-campeon/
+/vit-chest-xray-results-weighted/
+/vit-chest-xray-results-robust/
